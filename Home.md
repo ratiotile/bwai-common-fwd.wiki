@@ -13,3 +13,11 @@ Welcome to the bwai-common-fwd wiki!
 - Frameworks
     1. **CAF** https://actor-framework.org/ - C++ Actor Framework, message passing and promise-chain style async. Although it may have some network baggage.
     2. **QP Framework** http://www.state-machine.com/qpcpp/index.html- actors, generated from UML state machines. Targeted towards realtime systems.
+
+## Event-Based programming
+Reactive programming to events.
+- Fast signals libraries
+    1. https://github.com/NoAvailableAlias/nano-signal-slot
+    2. https://github.com/miguelmartin75/Wink-Signals
+    3. LibSig++ slower but safer http://libsigc.sourceforge.net/index.shtml
+    4. C++11 Impossibly fast delegates, https://github.com/marcmo/delegates
